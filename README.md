@@ -2,7 +2,9 @@
 
 > **The fastest way to build onchain games on Starknet**
 > From zero to deployed in 5 minutes ⚡
-
+\
+>
+> 
 <div align="center">
   <img src="./client/src/assets/Dojo-Logo-Stylized-Red.svg" alt="Dojo Engine" height="60"/>
   &nbsp;&nbsp;&nbsp;
